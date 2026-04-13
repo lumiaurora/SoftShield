@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security reports
+    url: https://github.com/lumiaurora/SoftShield/security
+    about: Please use private security reporting for vulnerabilities.
+  - name: Documentation
+    url: https://lumiaurora.github.io/SoftShield/
+    about: Check the project docs and roadmap before opening a new issue.

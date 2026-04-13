@@ -1,0 +1,52 @@
+@import "@fontsource/ibm-plex-sans/400.css";
+@import "@fontsource/ibm-plex-sans/500.css";
+@import "@fontsource/ibm-plex-sans/600.css";
+@import "@fontsource/space-grotesk/500.css";
+@import "@fontsource/space-grotesk/700.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #162038;
+  background:
+    radial-gradient(circle at top left, rgba(255, 203, 231, 0.85), transparent 32%),
+    radial-gradient(circle at top right, rgba(196, 233, 255, 0.85), transparent 30%),
+    radial-gradient(circle at bottom left, rgba(218, 197, 255, 0.65), transparent 30%),
+    linear-gradient(180deg, #fffafd 0%, #f6f8ff 52%, #eef6ff 100%);
+}
+
+body {
+  @apply min-h-screen bg-transparent font-sans text-shield-900 antialiased;
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+@layer components {
+  .glass-panel {
+    @apply rounded-[28px] border border-white/70 bg-white/65 shadow-soft backdrop-blur-xl;
+  }
+
+  .glass-panel-strong {
+    @apply rounded-[32px] border border-white/80 bg-white/80 shadow-glow backdrop-blur-xl;
+  }
+
+  .section-title {
+    @apply font-display text-lg font-semibold tracking-tight text-shield-900;
+  }
+}
+
+.dashboard-shell::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: theme("backgroundImage.dashboard-grid");
+  background-size: 44px 44px;
+  opacity: 0.22;
+  mask-image: radial-gradient(circle at center, black 36%, transparent 100%);
+}

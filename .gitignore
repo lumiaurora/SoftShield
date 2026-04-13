@@ -1,0 +1,11 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+backend/softshield.db
+backend/softshield.db-shm
+backend/softshield.db-wal
+frontend/node_modules/
+frontend/dist/
+.idea/
+.vscode/
